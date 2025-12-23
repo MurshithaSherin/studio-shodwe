@@ -1,0 +1,93 @@
+{
+  "orders": [
+    {
+      "id": "1766496533502",
+      "userId": "1766496514312",
+      "userName": "murshitha",
+      "userEmail": "murshithachl@gmail.com",
+      "userCity": "nagercoil",
+      "userAddress": "23-50 green street colachel",
+      "items": [
+        {
+          "id": 3,
+          "name": "Custom Rubber Stamps",
+          "category": "Stamps & Seals",
+          "price": "₹499",
+          "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400&h=400&fit=crop"
+        },
+        {
+          "id": 2,
+          "name": "Custom Keychains",
+          "category": "3D Printed Items",
+          "price": "₹299",
+          "image": "https://images.unsplash.com/photo-1635514569146-9a9607ecf303?w=400&h=400&fit=crop"
+        },
+        {
+          "id": 6,
+          "name": "Custom Name Plates",
+          "category": "Signage",
+          "price": "₹699",
+          "image": "https://images.unsplash.com/photo-1599305090598-fe179d501227?w=400&h=400&fit=crop"
+        }
+      ],
+      "totalPrice": "₹1,497",
+      "status": "completed",
+      "createdAt": "2025-12-23T13:28:53.502Z",
+      "updatedAt": "2025-12-23T13:32:15.178Z"
+    },
+    {
+      "id": "1766496558935",
+      "userId": "1766496514312",
+      "userName": "murshitha",
+      "userEmail": "murshithachl@gmail.com",
+      "userCity": "nagercoil",
+      "userAddress": "23-50 green street colachel",
+      "items": [
+        {
+          "id": 3,
+          "name": "Custom Rubber Stamps",
+          "category": "Stamps & Seals",
+          "price": "₹499",
+          "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400&h=400&fit=crop"
+        },
+        {
+          "id": 4,
+          "name": "Custom 3D Figurines",
+          "category": "3D Printed Items",
+          "price": "₹899",
+          "image": "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=400&h=400&fit=crop"
+        },
+        {
+          "id": 2,
+          "name": "Custom Keychains",
+          "category": "3D Printed Items",
+          "price": "₹299",
+          "image": "https://images.unsplash.com/photo-1635514569146-9a9607ecf303?w=400&h=400&fit=crop"
+        }
+      ],
+      "totalPrice": "₹1,697",
+      "status": "pending",
+      "createdAt": "2025-12-23T13:29:18.935Z"
+    },
+    {
+      "id": "1766496819239",
+      "userId": "1766496514312",
+      "userName": "murshitha",
+      "userEmail": "murshithachl@gmail.com",
+      "userCity": "nagercoil",
+      "userAddress": "23-50 green street colachel",
+      "items": [
+        {
+          "id": 2,
+          "name": "Custom Keychains",
+          "category": "3D Printed Items",
+          "price": "₹299",
+          "image": "https://images.unsplash.com/photo-1635514569146-9a9607ecf303?w=400&h=400&fit=crop"
+        }
+      ],
+      "totalPrice": "₹299",
+      "status": "pending",
+      "createdAt": "2025-12-23T13:33:39.239Z"
+    }
+  ]
+}

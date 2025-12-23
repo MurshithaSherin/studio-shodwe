@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": "1766496514312",
+      "name": "murshitha",
+      "email": "murshithachl@gmail.com",
+      "password": "$2a$10$X8x/cjtuxCO37u9im34k.OdNUt4otQDtQ9Xq2KANUWk8QDyVDmt7C",
+      "city": "nagercoil",
+      "address": "23-50 green street colachel",
+      "createdAt": "2025-12-23T13:28:34.312Z"
+    }
+  ]
+}
